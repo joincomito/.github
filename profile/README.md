@@ -6,8 +6,12 @@
 
 <p align="center"><strong>Pairing neurodivergent adults with vetted companions for daily living support, life skills, and meaningful connections.</strong></p>
 
-Comito is building in-person, non-medical support for neurodivergent adults, starting in New York City. A trained companion works alongside you, at your pace, on goals you choose: resetting the apartment, getting through the paperwork, running the errand you've been putting off, or building a routine that sticks.
+We’re building two ways for neurodivergent adults to get practical, non-medical support. We plan to launch in New York City first. We’re not taking bookings yet, and you won’t need a diagnosis to get started.
 
-We're also building Foundations, a practical way to learn the basics of adult life, including work, money, housing, health, and relationships. You learn by doing the real task with someone beside you.
+**In-Person Practical Assistance** pairs you with a vetted companion who works alongside you at your pace. You choose what to tackle, whether that’s sorting mail, learning a subway route, or building a routine that sticks.
 
-Consistency matters to us. We want each member to have a companion who gets to know them, and chances to meet other members along the way. Our software is there to support those relationships, and we're designing it to be accessible from the start.
+**Foundations** is our online life skills program. You’ll meet one-on-one with a companion by video to work on a real task you choose, like applying for a job, renting an apartment, or finding a doctor.
+
+Our goal is to help you live more independently, on your terms. We aim to match you with a companion who shares your interests and gets to know you over time. You might learn to ride the subway on your own and keep getting help with paperwork. Both count as success.
+
+We’re designing our software to be accessible from the start.
