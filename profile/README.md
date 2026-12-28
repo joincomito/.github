@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./comito-logo.png" alt="Comito logo" width="160">
+  <img src="https://raw.githubusercontent.com/joincomito/.github/main/profile/comito-logo.png" alt="Comito logo" width="160">
 </p>
 
 <h1 align="center">Comito</h1>
